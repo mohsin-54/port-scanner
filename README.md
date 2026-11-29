@@ -57,6 +57,6 @@ git init
 git add simple_port_scanner.py README.md
 git commit -m "Initial commit: simple interactive TCP port scanner"
 git branch -M main
-git remote add origin https://github.com/<your-username>/<repo-name>.git
+git remote add origin https://github.com/mohsin-54/port-scanner.git
 git push -u origin main
 ```
