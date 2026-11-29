@@ -40,7 +40,6 @@ Open ports on 45.33.32.156: [22, 80]
 ## Limitations (by design)
 
 This is a learning-focused scanner, kept intentionally simple:
-- **No multithreading** — scans one port at a time, so large ranges (e.g. `1-65535`) will be slow
 - **No banner grabbing** — tells you a port is open, not what service is running on it
 - **No CLI arguments or output file** — interactive prompts only, no way to script it or save results
 
